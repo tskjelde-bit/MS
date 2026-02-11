@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marem Studio</title>
+<meta name="description" content="Marem Studio er et interiørdesignstudio som tilbyr interiørdesign, boligstyling og salg av møbler og interiør i Oslo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Intro Overlay -->
+<div class="intro-overlay" id="introOverlay">
+  <div class="intro-inner">
+    <img class="intro-logo" src="logo.avif" alt="Marem Studio">
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="site-logo" href="/">
+      <img class="logo-img" src="logo.avif" alt="Marem Studio">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <ul class="nav-list">
+        <li class="nav-item"><a href="/" class="nav-link">Hjem</a></li>
+        <li class="nav-item"><a href="/interiordesign/" class="nav-link">Interiørdesign</a></li>
+        <li class="nav-item"><a href="/boligstyling/" class="nav-link">Boligstyling</a></li>
+        <li class="nav-item"><a href="/kontakt/" class="nav-link">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile Navigation Overlay -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay">
+  <nav class="mobile-nav">
+    <ul class="mobile-nav-list">
+      <li class="mobile-nav-item"><a href="/" class="mobile-nav-link">Hjem</a></li>
+      <li class="mobile-nav-item"><a href="/interiordesign/" class="mobile-nav-link">Interiørdesign</a></li>
+      <li class="mobile-nav-item"><a href="/boligstyling/" class="mobile-nav-link">Boligstyling</a></li>
+      <li class="mobile-nav-item"><a href="/kontakt/" class="mobile-nav-link">Kontakt</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <a href="https://www.instagram.com/maremstudio/" target="_blank" rel="noopener noreferrer" class="mobile-nav-social">Instagram</a>
+    </div>
+  </nav>
+</div>
+
+<!-- Main Content -->
+<main class="site-main">
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-image" style="background-image: url('bg.jpg');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-caption">
+      <span class="hero-caption-text">Interior Design Studio</span>
+    </div>
+    <div class="hero-scroll-indicator" id="scrollIndicator">
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section class="featured-projects" id="featuredProjects">
+    <div class="section-inner">
+      <h2 class="section-heading">Utvalgte prosjekter</h2>
+    </div>
+
+    <div class="project-grid">
+      <a href="/projects/mogens-thorsens-gate-1/" class="project-item" data-animate>
+        <div class="project-image-wrapper">
+          <div class="project-image" style="background-image: url('Mogens Thorsens gate 1.jpg');"></div>
+          <div class="project-border"></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Mogens Thorsens gate 1</h3>
+          <span class="project-subtitle">Leilighet</span>
+        </div>
+      </a>
+
+      <a href="/projects/tidemands-gate-2/" class="project-item" data-animate>
+        <div class="project-image-wrapper">
+          <div class="project-image" style="background-image: url('Tidemands gate 2.jpg');"></div>
+          <div class="project-border"></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Tidemands gate 2</h3>
+          <span class="project-subtitle">Leilighet</span>
+        </div>
+      </a>
+
+      <a href="/projects/welhavens-gate-1/" class="project-item" data-animate>
+        <div class="project-image-wrapper">
+          <div class="project-image" style="background-image: url('Welhavens gate 1.jpg');"></div>
+          <div class="project-border"></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Welhavens gate 1</h3>
+          <span class="project-subtitle">Leilighet</span>
+        </div>
+      </a>
+
+      <a href="/projects/kjelsasveien-53/" class="project-item" data-animate>
+        <div class="project-image-wrapper">
+          <div class="project-image" style="background-image: url('Kjelsåsvceien 53.jpg');"></div>
+          <div class="project-border"></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Kjelsåsveien 53</h3>
+          <span class="project-subtitle">Leilighet</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="section-inner section-cta">
+      <a href="/interiors/" class="text-link">Vis flere prosjekter<span class="text-link-arrow">&rarr;</span></a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="aboutSection">
+    <div class="about-inner">
+      <div class="about-content" data-animate>
+        <h2 class="about-heading">Interiørdesignstudio</h2>
+        <p class="about-text">Interiørdesign · Boligstyling · Salg av Møbler og Interiør</p>
+        <p class="about-text">To søstre med lidenskap for estetikk, interiørdesign og entreprenørskap. Vi skaper unike, tidløse rom som reflekterer personligheten til de som bor i dem — med fokus på kvalitet, tekstur og gjennomtenkte detaljer.</p>
+        <a href="/kontakt/" class="text-link">Om oss<span class="text-link-arrow">&rarr;</span></a>
+      </div>
+      <div class="about-image" data-animate>
+        <div class="about-image-inner" style="background-image: url('oss.jpg');"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process-section" id="processSection">
+    <div class="process-inner">
+      <h2 class="section-heading" data-animate>The Process</h2>
+      <div class="process-timeline">
+        <div class="process-step" data-animate>
+          <span class="process-number">01</span>
+          <h3 class="process-title">Consultation</h3>
+          <p class="process-desc">Every project begins with a consultation. We take the time to understand not just your space, but your story.</p>
+        </div>
+        <div class="process-step" data-animate>
+          <span class="process-number">02</span>
+          <h3 class="process-title">Concept</h3>
+          <p class="process-desc">We develop a design concept that reflects your personality, exploring your lifestyle, collections and passions.</p>
+        </div>
+        <div class="process-step" data-animate>
+          <span class="process-number">03</span>
+          <h3 class="process-title">Design</h3>
+          <p class="process-desc">Detailed design development including layouts, finishes, lighting, bespoke furniture and sourcing.</p>
+        </div>
+        <div class="process-step" data-animate>
+          <span class="process-number">04</span>
+          <h3 class="process-title">Implementation</h3>
+          <p class="process-desc">We manage the project from concept through to completion, working with architects and craftspeople.</p>
+        </div>
+        <div class="process-step" data-animate>
+          <span class="process-number">05</span>
+          <h3 class="process-title">Installation</h3>
+          <p class="process-desc">The final stage brings everything together, styling and placing every element to create a cohesive home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Press Banner -->
+  <section class="press-banner" id="pressBanner">
+    <div class="press-inner" data-animate>
+      <p class="press-quote">Drømmer du om et raskere salg og bedre pris ved salg av bolig?</p>
+      <a href="/kontakt/" class="text-link text-link--light">Kontakt oss!<span class="text-link-arrow">&rarr;</span></a>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col footer-col--brand">
+      <a href="/"><img class="footer-logo-img" src="logo.avif" alt="Marem Studio"></a>
+      <p class="footer-tagline">Interiørdesign og boligstyling</p>
+    </div>
+    <div class="footer-col footer-col--contact">
+      <h4 class="footer-heading">Kontakt</h4>
+      <address class="footer-address">
+        Skovveien 11 A<br>
+        0257 Oslo
+      </address>
+      <a href="tel:+4741314730" class="footer-link">+47 413 14 730</a>
+      <a href="mailto:martine@maremstudio.no" class="footer-link">martine@maremstudio.no</a>
+    </div>
+    <div class="footer-col footer-col--nav">
+      <h4 class="footer-heading">Utforsk</h4>
+      <ul class="footer-nav">
+        <li><a href="/" class="footer-link">Hjem</a></li>
+        <li><a href="/interiordesign/" class="footer-link">Interiørdesign</a></li>
+        <li><a href="/boligstyling/" class="footer-link">Boligstyling</a></li>
+        <li><a href="/kontakt/" class="footer-link">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-col--social">
+      <h4 class="footer-heading">Følg</h4>
+      <a href="https://www.instagram.com/maremstudio/" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copyright">&copy; 2025 Marem Studio. Alle rettigheter reservert.</p>
+    <a href="/privacy/" class="footer-link footer-link--small">Privacy Policy</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
